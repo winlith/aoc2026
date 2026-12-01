@@ -42,17 +42,26 @@
                 return;
             }
 
+            string input;
+            try
+            {
+                input = File.ReadAllText($"inputs/day{day}.txt");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error reading input file for day {day}: {ex.Message}");
+                return;
+            }
+
             if (runPartI)
             {
-                var part1Input = File.ReadAllText($"inputs/day{day}p1.txt");
-                var partIResult = await dayInstance.PartI(part1Input);
+                var partIResult = await dayInstance.PartI(input);
                 Console.WriteLine($"Part I:\n{partIResult}");
             }
 
             if (runPartII)
             {
-                var part2Input = File.ReadAllText($"inputs/day{day}p2.txt");
-                var partIIResult = await dayInstance.PartII(part2Input);
+                var partIIResult = await dayInstance.PartII(input);
                 Console.WriteLine($"Part II:\n{partIIResult}");
             }
         }
