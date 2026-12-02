@@ -2,7 +2,7 @@
 {
     public static class Program
     {
-        public static async Task Main(string[] args)
+        public static void Main(string[] args)
         {
             bool runPartI = true;
             bool runPartII = true;
@@ -55,13 +55,13 @@
 
             if (runPartI)
             {
-                var partIResult = await dayInstance.PartI(input);
+                var partIResult = dayInstance.PartI(input);
                 Console.WriteLine($"Part I:\n{partIResult}");
             }
 
             if (runPartII)
             {
-                var partIIResult = await dayInstance.PartII(input);
+                var partIIResult = dayInstance.PartII(input);
                 Console.WriteLine($"Part II:\n{partIIResult}");
             }
         }

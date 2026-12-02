@@ -20,18 +20,18 @@ namespace aoc2026
             return occurences.OrderByDescending(x => x.Value).ToDictionary(x => x.Key, x => x.Value);
         }
 
-        public Task<string> PartI(string input)
+        public string PartI(string input)
         {
             var occurences = getOrderedOccurences(input);
-            return Task.FromResult((occurences.Keys.ElementAt(0) * occurences.Keys.ElementAt(1) * occurences.Keys.ElementAt(2)).ToString());
+            return (occurences.Keys.ElementAt(0) * occurences.Keys.ElementAt(1) * occurences.Keys.ElementAt(2)).ToString();
 
         }
 
-        public Task<string> PartII(string input)
+        public string PartII(string input)
         {
             var occurences = getOrderedOccurences(input);
             var count = occurences.Count;
-            return Task.FromResult((occurences.Keys.ElementAt(count - 1) * occurences.Keys.ElementAt(count - 2) * occurences.Keys.ElementAt(count - 3)).ToString());
+            return (occurences.Keys.ElementAt(count - 1) * occurences.Keys.ElementAt(count - 2) * occurences.Keys.ElementAt(count - 3)).ToString();
         }
     }
 }

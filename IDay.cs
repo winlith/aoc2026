@@ -2,7 +2,7 @@ namespace aoc2026
 {
     public interface IDay
     {
-        Task<string> PartI(string input);
-        Task<string> PartII(string input);
+        string PartI(string input);
+        string PartII(string input);
     }
 }
