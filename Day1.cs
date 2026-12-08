@@ -2,7 +2,7 @@ namespace aoc2026
 {
     public class Day1 : IDay
     {
-        private Dictionary<int, int> getOrderedOccurences(string input)
+        private static Dictionary<int, int> getOrderedOccurences(string input)
         {
             var ids = input.Split("\n").Where(x => !string.IsNullOrEmpty(x)).Select(x => int.Parse(x)).ToList();
             var occurences = new Dictionary<int, int>();

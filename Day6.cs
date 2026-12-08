@@ -2,7 +2,7 @@ namespace aoc2026
 {
     public class Day6 : IDay
     {
-        private Dictionary<int, HashSet<int>> createGraph(string input)
+        private static Dictionary<int, HashSet<int>> createGraph(string input)
         {
             var graph = new Dictionary<int, HashSet<int>>();
             foreach (var line in input.Split(Environment.NewLine, StringSplitOptions.TrimEntries | StringSplitOptions.RemoveEmptyEntries))
@@ -27,7 +27,7 @@ namespace aoc2026
             return graph;
         }
 
-        private Dictionary<int, Dictionary<int, int>> computeDistances(Dictionary<int, HashSet<int>> graph)
+        private static Dictionary<int, Dictionary<int, int>> computeDistances(Dictionary<int, HashSet<int>> graph)
         {
             var distances = new Dictionary<int, Dictionary<int, int>>();
             foreach (var start in graph.Keys)
@@ -53,7 +53,7 @@ namespace aoc2026
             return distances;
         }
 
-        private (int x, int y) getCoords(int[,] grid, int point)
+        private static (int x, int y) getCoords(int[,] grid, int point)
         {
             int len = grid.GetLength(0);
             for (int i = 0; i < len; i++)
@@ -69,7 +69,7 @@ namespace aoc2026
             return (-1, -1);
         }
 
-        private int[,] rotateGrid(int[,] grid)
+        private static int[,] rotateGrid(int[,] grid)
         {
             int len = grid.GetLength(0);
             int[,] newGrid = new int[len, len];
@@ -83,7 +83,7 @@ namespace aoc2026
             return newGrid;
         }
 
-        private int[,] flipGrid(int[,] grid)
+        private static int[,] flipGrid(int[,] grid)
         {
             int len = grid.GetLength(0);
             int[,] newGrid = new int[len, len];
@@ -97,7 +97,7 @@ namespace aoc2026
             return newGrid;
         }
 
-        private bool gridCheck(int[,] grid)
+        private static bool gridCheck(int[,] grid)
         {
             var pref1 = (47, 30);
             var pref2 = (29, 59);

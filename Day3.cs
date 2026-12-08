@@ -2,7 +2,7 @@ namespace aoc2026
 {
     public class Day3 : IDay
     {
-        private List<(int, int)> getPairs(string line)
+        private static List<(int, int)> getPairs(string line)
         {
             var pairs = new List<(int, int)>();
             for (int i = 0; i < line.Length; i++)
@@ -35,7 +35,7 @@ namespace aoc2026
             }
         }
 
-        private List<(Point, Point)> getAllPairs(List<string> lines)
+        private static List<(Point, Point)> getAllPairs(List<string> lines)
         {
             var points = new List<Point>();
             for (int y = 0; y < lines.Count; y++)

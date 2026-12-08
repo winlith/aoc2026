@@ -2,7 +2,7 @@ namespace aoc2026
 {
     public class Day4 : IDay
     {
-        private int getProgramLength(string line)
+        private static int getProgramLength(string line)
         {
             var progLength = 0;
             var foundLength = false;

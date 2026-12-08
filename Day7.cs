@@ -66,7 +66,7 @@ namespace aoc2026
             }
         }
 
-        private (int x, int y) ResolvePointEasy(string pointName, Dictionary<string, (int x, int y)> knownPoints, List<Point> points)
+        private static (int x, int y) ResolvePointEasy(string pointName, Dictionary<string, (int x, int y)> knownPoints, List<Point> points)
         {
             if (knownPoints.ContainsKey(pointName))
             {
@@ -96,7 +96,7 @@ namespace aoc2026
             }
         }
 
-        private (int x, int y) ResolvePointZ3(string pointName, List<Point> points)
+        private static (int x, int y) ResolvePointZ3(string pointName, List<Point> points)
         {
             using var ctx = new Context();
             var solver = ctx.MkSolver();

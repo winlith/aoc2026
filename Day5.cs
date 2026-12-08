@@ -114,14 +114,14 @@ namespace aoc2026
             }
         }
 
-        private List<List<Button>> GenerateSequences(List<Button> buttons, int maxLength)
+        private static List<List<Button>> GenerateSequences(List<Button> buttons, int maxLength)
         {
             var sequences = new List<List<Button>>();
             GenerateSequencesRecursive(buttons, new List<Button>(), maxLength, sequences);
             return sequences;
         }
 
-        private void GenerateSequencesRecursive(List<Button> buttons, List<Button> currentSequence, int maxLength, List<List<Button>> sequences)
+        private static void GenerateSequencesRecursive(List<Button> buttons, List<Button> currentSequence, int maxLength, List<List<Button>> sequences)
         {
             if (currentSequence.Count > 0)
             {
