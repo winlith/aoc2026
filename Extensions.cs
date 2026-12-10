@@ -12,5 +12,10 @@ namespace aoc2026
             chars[index] = newChar;
             return new string(chars);
         }
+
+        public static bool ElementsEqual<T>(this List<T> list1, List<T> list2)
+        {
+            return list1.Order().SequenceEqual(list2.Order());
+        }
     }
 }
